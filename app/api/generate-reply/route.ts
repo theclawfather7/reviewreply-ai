@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 
-export const runtime = "edge";
+export const runtime = "nodejs";
+export const maxDuration = 30;
 
 const GOOGLE_API_KEY = process.env.GOOGLE_API_KEY!;
 
@@ -77,7 +78,7 @@ export async function POST(req: NextRequest) {
 
     const prompt = buildPrompt(review, stars, businessName, businessType, tone);
 
-    const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemma-3-12b-it:generateContent?key=${GOOGLE_API_KEY}`;
+    const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemma-3-4b-it:generateContent?key=${GOOGLE_API_KEY}`;
 
     const geminiRes = await fetch(apiUrl, {
       method: "POST",
