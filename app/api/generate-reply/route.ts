@@ -77,7 +77,7 @@ export async function POST(req: NextRequest) {
 
     const prompt = buildPrompt(review, stars, businessName, businessType, tone);
 
-    const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=${GOOGLE_API_KEY}`;
+    const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemma-3-12b-it:generateContent?key=${GOOGLE_API_KEY}`;
 
     const geminiRes = await fetch(apiUrl, {
       method: "POST",
