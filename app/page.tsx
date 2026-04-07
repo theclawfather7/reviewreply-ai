@@ -152,7 +152,8 @@ export default function Home() {
 
       {/* Footer */}
       <footer className="py-8 px-6 bg-slate-950 text-center text-slate-500 text-sm">
-        © 2026 ReviewReply AI · Made for local business owners
+        © 2026 ReviewReply AI · Made for local business owners ·{" "}
+        <a href="/blog" className="hover:text-slate-300 transition-colors">Blog</a>
       </footer>
     </main>
   );
